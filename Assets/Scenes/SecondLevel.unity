@@ -2518,6 +2518,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: fda28f57b1216074ab7665b4befe199b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::DistractionMonkey
+  promptHeight: 0.5
   distractionDuration: 10
   isActive: 0
   monkeyAnimator: {fileID: 0}
@@ -2718,6 +2719,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: FallTrigger
       objectReference: {fileID: 0}
+    - target: {fileID: 2558563825455295658, guid: a23d0d54888e64948b931317eb47187d, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 2830756576028334649, guid: a23d0d54888e64948b931317eb47187d, type: 3}
       propertyPath: m_LocalScale.x
       value: 78.22825
@@ -2728,11 +2733,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2830756576028334649, guid: a23d0d54888e64948b931317eb47187d, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -12.923211
+      value: -15
       objectReference: {fileID: 0}
     - target: {fileID: 2830756576028334649, guid: a23d0d54888e64948b931317eb47187d, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -8.217403
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 2830756576028334649, guid: a23d0d54888e64948b931317eb47187d, type: 3}
       propertyPath: m_LocalRotation.w
@@ -3667,8 +3672,8 @@ Transform:
   m_GameObject: {fileID: 1198301008}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 40.7041, y: -7.8100004, z: 12.2234}
-  m_LocalScale: {x: 266.3, y: 1, z: 177.7}
+  m_LocalPosition: {x: 40.704098, y: -7.8100004, z: 12.223398}
+  m_LocalScale: {x: 266.30002, y: 1, z: 177.7}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1549292497}
