@@ -5,10 +5,12 @@ using UnityEngine.SceneManagement;
 public class SceneTransitionManager : MonoBehaviour
 {
     public static SceneTransitionManager Instance;
+    public static string lastLevel = "TestLevel";  // nivelul in care ai pierdut, il foloseste butonul de retry
 
     [Header("Black Screen UI")]
     public CanvasGroup blackScreenOverlay;
     public string playersLayerName = "Players";
+    public string loseScene = "LoseMenu";  // scena care apare cand pierzi
 
     [Header("Audio & Timing")]
     public AudioSource audioSource;
@@ -52,6 +54,7 @@ public class SceneTransitionManager : MonoBehaviour
     private IEnumerator LoseRoutine()
     {
         isTransitioning = true;
+        lastLevel = SceneManager.GetActiveScene().name;
 
         if (blackScreenOverlay != null) blackScreenOverlay.alpha = 1f;
         if (audioSource != null && lightsOffSound != null)
@@ -59,11 +62,11 @@ public class SceneTransitionManager : MonoBehaviour
 
         yield return new WaitForSeconds(blackScreenHoldTime);
 
-        AsyncOperation asyncLoad = SceneManager.LoadSceneAsync(SceneManager.GetActiveScene().buildIndex);
+        AsyncOperation asyncLoad = SceneManager.LoadSceneAsync(loseScene);
         while (!asyncLoad.isDone)
             yield return null;
 
-        yield return StartCoroutine(FadeOutBlackCurtainRoutine());
+        if (blackScreenOverlay != null) blackScreenOverlay.alpha = 0f;
         isTransitioning = false;
     }
 

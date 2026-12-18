@@ -47,7 +47,7 @@ public class Interactable : MonoBehaviour
             prompt.fontMaterial.EnableKeyword("OUTLINE_ON");  // fara asta shaderul fontului nu deseneaza conturul
         }
 
-        prompt.text = p1 && p2 ? "E / Shift" : (p1 ? "E" : "Shift");
+        prompt.text = p1 && p2 ? "E / Rshift" : (p1 ? "E" : "Rshift");
 
         // il tinem drept si de marime normala chiar daca obiectul e rotit sau scalat
         Vector3 s = transform.lossyScale;
