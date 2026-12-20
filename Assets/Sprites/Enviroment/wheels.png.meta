@@ -1,0 +1,3653 @@
+fileFormatVersion: 2
+guid: 32f59e29dfe78c649ada816c0e45c214
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4673112251582950578
+    second: wheels_0
+  - first:
+      213: -4380801312336655772
+    second: wheels_1
+  - first:
+      213: -6581993127691855439
+    second: wheels_2
+  - first:
+      213: 5767260758280246048
+    second: wheels_3
+  - first:
+      213: 7771588909235068314
+    second: wheels_4
+  - first:
+      213: 7305951325879276459
+    second: wheels_5
+  - first:
+      213: -6794681377156211949
+    second: wheels_6
+  - first:
+      213: -3700053506294701309
+    second: wheels_7
+  - first:
+      213: 4115930306702577618
+    second: wheels_8
+  - first:
+      213: 6644062783891701800
+    second: wheels_9
+  - first:
+      213: -1184038582914995469
+    second: wheels_10
+  - first:
+      213: -3309832417688262745
+    second: wheels_11
+  - first:
+      213: 8414824211604945382
+    second: wheels_12
+  - first:
+      213: 2171453196115151758
+    second: wheels_13
+  - first:
+      213: -140561107514458558
+    second: wheels_14
+  - first:
+      213: -6494242496161810837
+    second: wheels_15
+  - first:
+      213: 4265422233848830879
+    second: wheels_16
+  - first:
+      213: -9214966259988177368
+    second: wheels_17
+  - first:
+      213: 3292339062774787867
+    second: wheels_18
+  - first:
+      213: -784350699725807632
+    second: wheels_19
+  - first:
+      213: 898152528410480585
+    second: wheels_20
+  - first:
+      213: 4743189186677867890
+    second: wheels_21
+  - first:
+      213: -5630088440929606430
+    second: wheels_22
+  - first:
+      213: -8894020847665681278
+    second: wheels_23
+  - first:
+      213: 4169498684669995926
+    second: wheels_24
+  - first:
+      213: 912907289960392457
+    second: wheels_25
+  - first:
+      213: 1692772318040956085
+    second: wheels_26
+  - first:
+      213: -5260957898788997758
+    second: wheels_27
+  - first:
+      213: 7218668550739179180
+    second: wheels_28
+  - first:
+      213: 4394484891826834787
+    second: wheels_29
+  - first:
+      213: -6887920788261492712
+    second: wheels_30
+  - first:
+      213: -5657030421762970248
+    second: wheels_31
+  - first:
+      213: 817799253845655497
+    second: wheels_32
+  - first:
+      213: -445862500753964223
+    second: wheels_33
+  - first:
+      213: 4292648275620188169
+    second: wheels_34
+  - first:
+      213: -8989503392234242979
+    second: wheels_35
+  - first:
+      213: 6667550377128567413
+    second: wheels_36
+  - first:
+      213: 6380430923462877476
+    second: wheels_37
+  - first:
+      213: -6977815071315706230
+    second: wheels_38
+  - first:
+      213: 3429809170989506529
+    second: wheels_39
+  - first:
+      213: 1121106324186093565
+    second: wheels_40
+  - first:
+      213: 6393937689960401589
+    second: wheels_41
+  - first:
+      213: 4399389481893772672
+    second: wheels_42
+  - first:
+      213: -4203307155020876502
+    second: wheels_43
+  - first:
+      213: 6193606608336480904
+    second: wheels_44
+  - first:
+      213: 6532677932205665425
+    second: wheels_45
+  - first:
+      213: 2961467157061564911
+    second: wheels_46
+  - first:
+      213: 6536053867058941432
+    second: wheels_47
+  - first:
+      213: -5968623387757123694
+    second: wheels_48
+  - first:
+      213: -5348381250884827434
+    second: wheels_49
+  - first:
+      213: 5315639567705865438
+    second: wheels_50
+  - first:
+      213: -2209447294874591227
+    second: wheels_51
+  - first:
+      213: 5789699411234544261
+    second: wheels_52
+  - first:
+      213: 6182753712128432586
+    second: wheels_53
+  - first:
+      213: 1884799666894180272
+    second: wheels_54
+  - first:
+      213: -7098721379212266093
+    second: wheels_55
+  - first:
+      213: -813212817971876218
+    second: wheels_56
+  - first:
+      213: -8968886248905277108
+    second: wheels_57
+  - first:
+      213: 8715691714222175895
+    second: wheels_58
+  - first:
+      213: 6320501975624410143
+    second: wheels_59
+  - first:
+      213: -6563869644704306243
+    second: wheels_60
+  - first:
+      213: -3985801321030447955
+    second: wheels_61
+  - first:
+      213: -294051791064521982
+    second: wheels_62
+  - first:
+      213: 6676632650023660466
+    second: wheels_63
+  - first:
+      213: 2952497891742363417
+    second: wheels_64
+  - first:
+      213: 8683805475754377765
+    second: wheels_65
+  - first:
+      213: 8512437269109566123
+    second: wheels_66
+  - first:
+      213: -6868657024648592611
+    second: wheels_67
+  - first:
+      213: 4899347124234295471
+    second: wheels_68
+  - first:
+      213: -3306818803331928938
+    second: wheels_69
+  - first:
+      213: 6199139267936681251
+    second: wheels_70
+  - first:
+      213: -4952283227938927221
+    second: wheels_71
+  - first:
+      213: 1731979924235148053
+    second: wheels_72
+  - first:
+      213: -603474733563966482
+    second: wheels_73
+  - first:
+      213: 1651779640777200743
+    second: wheels_74
+  - first:
+      213: -7205277270669566294
+    second: wheels_75
+  - first:
+      213: -8632641719583351900
+    second: wheels_76
+  - first:
+      213: -5267751950915888629
+    second: wheels_77
+  - first:
+      213: 6224785568062809445
+    second: wheels_78
+  - first:
+      213: 6386888511541168758
+    second: wheels_79
+  - first:
+      213: -313722202043822068
+    second: wheels_80
+  - first:
+      213: 6979621316741354270
+    second: wheels_81
+  - first:
+      213: 4485714207343650202
+    second: wheels_82
+  - first:
+      213: -4697055313518855922
+    second: wheels_83
+  - first:
+      213: -4124005005672200654
+    second: wheels_84
+  - first:
+      213: 7338804390825623346
+    second: wheels_85
+  - first:
+      213: 804641415010304127
+    second: wheels_86
+  - first:
+      213: 6805345603790722290
+    second: wheels_87
+  - first:
+      213: 1299627233415661216
+    second: wheels_88
+  - first:
+      213: 8622530374366650879
+    second: wheels_89
+  - first:
+      213: -3544280024594358904
+    second: wheels_90
+  - first:
+      213: 6848681921114744009
+    second: wheels_91
+  - first:
+      213: 5721569782950402715
+    second: wheels_92
+  - first:
+      213: 7402099594337679262
+    second: wheels_93
+  - first:
+      213: -5348581351826501167
+    second: wheels_94
+  - first:
+      213: -4395691702378716089
+    second: wheels_95
+  - first:
+      213: -8001969886990290552
+    second: wheels_96
+  - first:
+      213: -3654876301672130461
+    second: wheels_97
+  - first:
+      213: 367249095435691482
+    second: wheels_98
+  - first:
+      213: -6821306208051337628
+    second: wheels_99
+  - first:
+      213: 1650412552324100444
+    second: wheels_100
+  - first:
+      213: 6188039320609327124
+    second: wheels_101
+  - first:
+      213: 1060979542691175419
+    second: wheels_102
+  - first:
+      213: -6860171719159722313
+    second: wheels_103
+  - first:
+      213: 7021236548089716419
+    second: wheels_104
+  - first:
+      213: -6336560107339346845
+    second: wheels_105
+  - first:
+      213: -6981956275155861745
+    second: wheels_106
+  - first:
+      213: 1041853128556290804
+    second: wheels_107
+  - first:
+      213: -997460765314162067
+    second: wheels_108
+  - first:
+      213: 4400041213772507032
+    second: wheels_109
+  - first:
+      213: -1189007843266403408
+    second: wheels_110
+  - first:
+      213: 523474750719175850
+    second: wheels_111
+  - first:
+      213: 7828670588583736453
+    second: wheels_112
+  - first:
+      213: 8457728698528979417
+    second: wheels_113
+  - first:
+      213: -1611296070125801908
+    second: wheels_114
+  - first:
+      213: -4138676942027193770
+    second: wheels_115
+  - first:
+      213: 987441831020548058
+    second: wheels_116
+  - first:
+      213: -3482922267408998864
+    second: wheels_117
+  - first:
+      213: 2541617109267439910
+    second: wheels_118
+  - first:
+      213: -2257317605332273593
+    second: wheels_119
+  - first:
+      213: 9069310584102753131
+    second: wheels_120
+  - first:
+      213: 2490512287076573692
+    second: wheels_121
+  - first:
+      213: 6335437923418184019
+    second: wheels_122
+  - first:
+      213: 6457150330563577867
+    second: wheels_123
+  - first:
+      213: -2371071579622229501
+    second: wheels_124
+  - first:
+      213: 6261616486988415050
+    second: wheels_125
+  - first:
+      213: -9197021509592305600
+    second: wheels_126
+  - first:
+      213: 3720992092590539241
+    second: wheels_127
+  - first:
+      213: 2864854792831886634
+    second: wheels_128
+  - first:
+      213: 1223719544019608684
+    second: wheels_129
+  - first:
+      213: 7905097503392846926
+    second: wheels_130
+  - first:
+      213: -4371615535798717298
+    second: wheels_131
+  - first:
+      213: -2863629605386547501
+    second: wheels_132
+  - first:
+      213: -2842062515393107182
+    second: wheels_133
+  - first:
+      213: -932109154444338676
+    second: wheels_134
+  - first:
+      213: -3305027085005986491
+    second: wheels_135
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: wheels_0
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 2012
+        width: 40
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bca02765da3ad040800000000000000
+      internalID: 4673112251582950578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_1
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 0
+        width: 1849
+        height: 2048
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46acb9aba644433c0800000000000000
+      internalID: -4380801312336655772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_2
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 2027
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b95ddd8f1018a4a0800000000000000
+      internalID: -6581993127691855439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1805
+        width: 158
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02318587a1d690050800000000000000
+      internalID: 5767260758280246048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1051
+        width: 110
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9d5253ffea3adb60800000000000000
+      internalID: 7771588909235068314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 904
+        width: 100
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba31455b504f36560800000000000000
+      internalID: 7305951325879276459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_6
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 1073
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31b54a8894174b1a0800000000000000
+      internalID: -6794681377156211949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_7
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 1068
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 303ad5390f4c6acc0800000000000000
+      internalID: -3700053506294701309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_8
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1054
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2df854b8ec8be1930800000000000000
+      internalID: 4115930306702577618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_9
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1030
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 820024376e3743c50800000000000000
+      internalID: 6644062783891701800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_10
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 1030
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3faaef0ae23719fe0800000000000000
+      internalID: -1184038582914995469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_11
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 1023
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a76e9dc3fc1112d0800000000000000
+      internalID: -3309832417688262745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_12
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1021
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e9b11c690677c470800000000000000
+      internalID: 8414824211604945382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_13
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 1013
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8b84d05d2d822e10800000000000000
+      internalID: 2171453196115151758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_14
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 1007
+        width: 20
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24e7d5dda60ac0ef0800000000000000
+      internalID: -140561107514458558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_15
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 994
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6677039bd0dfd5a0800000000000000
+      internalID: -6494242496161810837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_16
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1009
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9bdc992ce2d13b30800000000000000
+      internalID: 4265422233848830879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_17
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 1000
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82ed130720ddd1080800000000000000
+      internalID: -9214966259988177368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_18
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 969
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1f65dc1fecb0bd20800000000000000
+      internalID: 3292339062774787867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_19
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 933
+        width: 36
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ff938bb13d6d15f0800000000000000
+      internalID: -784350699725807632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_20
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 984
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cf860a47f0e67c00800000000000000
+      internalID: 898152528410480585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_21
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 978
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 275886e4f6133d140800000000000000
+      internalID: 4743189186677867890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_22
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 965
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e4ab587468edd1b0800000000000000
+      internalID: -5630088440929606430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_23
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 952
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28ce7fd5927129480800000000000000
+      internalID: -8894020847665681278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_24
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 953
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69ba63776f80dd930800000000000000
+      internalID: 4169498684669995926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_25
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 946
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90724fae75c4bac00800000000000000
+      internalID: 912907289960392457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_26
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 934
+        width: 22
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bc127e547fed7710800000000000000
+      internalID: 1692772318040956085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_27
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 913
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28575603aa25df6b0800000000000000
+      internalID: -5260957898788997758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 895
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca6b71efcccdd2460800000000000000
+      internalID: 7218668550739179180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_29
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 895
+        width: 26
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36dc824e9b85cfc30800000000000000
+      internalID: 4394484891826834787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_30
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 887
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81825ae69803960a0800000000000000
+      internalID: -6887920788261492712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_31
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 779
+        width: 16
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87d6d3bbdc03e71b0800000000000000
+      internalID: -5657030421762970248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_32
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 856
+        width: 28
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cfbc07a618695b00800000000000000
+      internalID: 817799253845655497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_33
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 883
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14384e7fa6affc9f0800000000000000
+      internalID: -445862500753964223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_34
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 874
+        width: 6
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 900d80efcdc829b30800000000000000
+      internalID: 4292648275620188169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_35
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 495
+        width: 16
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5c75be0b4ede3380800000000000000
+      internalID: -8989503392234242979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 483
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57225c6edb5e78c50800000000000000
+      internalID: 6667550377128567413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_37
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 495
+        width: 60
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4212ce2be18db8850800000000000000
+      internalID: 6380430923462877476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_38
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 433
+        width: 12
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e3cd5a922d92f90800000000000000
+      internalID: -6977815071315706230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_39
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 473
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1efd434e441299f20800000000000000
+      internalID: 3429809170989506529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_40
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 458
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df75e801348fe8f00800000000000000
+      internalID: 1121106324186093565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_41
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 458
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ba4216d374dbb850800000000000000
+      internalID: 6393937689960401589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_42
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 463
+        width: 42
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d3ed0cc65cd0d30800000000000000
+      internalID: 4399389481893772672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_43
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 437
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a257f1f996adaa5c0800000000000000
+      internalID: -4203307155020876502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_44
+      rect:
+        serializedVersion: 2
+        x: 1156
+        y: 471
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88a6868256c14f550800000000000000
+      internalID: 6193606608336480904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_45
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 449
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19ce62db7fbb8aa50800000000000000
+      internalID: 6532677932205665425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_46
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 426
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe9f3a650be391920800000000000000
+      internalID: 2961467157061564911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_47
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 434
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fdcdd2dc5ab4ba50800000000000000
+      internalID: 6536053867058941432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_48
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 439
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 297e5a6e6a03b2da0800000000000000
+      internalID: -5968623387757123694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_49
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 421
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d686a9d69bb6c5b0800000000000000
+      internalID: -5348381250884827434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_50
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 417
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc7e1bf502f4c940800000000000000
+      internalID: 5315639567705865438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_51
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 383
+        width: 15
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5006d0734677651e0800000000000000
+      internalID: -2209447294874591227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_52
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 405
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58a5cea70f4295050800000000000000
+      internalID: 5789699411234544261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_53
+      rect:
+        serializedVersion: 2
+        x: 1753
+        y: 218
+        width: 145
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac994295ebd8dc550800000000000000
+      internalID: 6182753712128432586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_54
+      rect:
+        serializedVersion: 2
+        x: 1916
+        y: 185
+        width: 116
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bf800a9f47282a10800000000000000
+      internalID: 1884799666894180272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_55
+      rect:
+        serializedVersion: 2
+        x: 1864
+        y: 197
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 395f49824864c7d90800000000000000
+      internalID: -7098721379212266093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_56
+      rect:
+        serializedVersion: 2
+        x: 1946
+        y: 204
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68eedf92043e6b4f0800000000000000
+      internalID: -813212817971876218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_57
+      rect:
+        serializedVersion: 2
+        x: 1832
+        y: 161
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c418d1fc97d188380800000000000000
+      internalID: -8968886248905277108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_58
+      rect:
+        serializedVersion: 2
+        x: 1858
+        y: 161
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7963706bf6b54f870800000000000000
+      internalID: 8715691714222175895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_59
+      rect:
+        serializedVersion: 2
+        x: 1946
+        y: 161
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f146f333f0fe6b750800000000000000
+      internalID: 6320501975624410143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_60
+      rect:
+        serializedVersion: 2
+        x: 1954
+        y: 165
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbb2e63c55378e4a0800000000000000
+      internalID: -6563869644704306243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_61
+      rect:
+        serializedVersion: 2
+        x: 2010
+        y: 140
+        width: 12
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dac82b2f0d69fa8c0800000000000000
+      internalID: -3985801321030447955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_62
+      rect:
+        serializedVersion: 2
+        x: 1930
+        y: 158
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 203280834715bebf0800000000000000
+      internalID: -294051791064521982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_63
+      rect:
+        serializedVersion: 2
+        x: 2002
+        y: 23
+        width: 46
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bb6f68550a28ac50800000000000000
+      internalID: 6676632650023660466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_64
+      rect:
+        serializedVersion: 2
+        x: 1764
+        y: 133
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91fa465803169f820800000000000000
+      internalID: 2952497891742363417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_65
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 137
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5228ee84213138870800000000000000
+      internalID: 8683805475754377765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_66
+      rect:
+        serializedVersion: 2
+        x: 1908
+        y: 141
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baa621e6890422670800000000000000
+      internalID: 8512437269109566123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_67
+      rect:
+        serializedVersion: 2
+        x: 1874
+        y: 126
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1344d9e3d0ada0a0800000000000000
+      internalID: -6868657024648592611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_68
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 127
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa8115b604afdf340800000000000000
+      internalID: 4899347124234295471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_69
+      rect:
+        serializedVersion: 2
+        x: 1898
+        y: 129
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69c61d291d1db12d0800000000000000
+      internalID: -3306818803331928938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_70
+      rect:
+        serializedVersion: 2
+        x: 1882
+        y: 113
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d7a8ad154c70650800000000000000
+      internalID: 6199139267936681251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_71
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 121
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d439b74a4f54bb0800000000000000
+      internalID: -4952283227938927221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_72
+      rect:
+        serializedVersion: 2
+        x: 1926
+        y: 118
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51bd42e809a390810800000000000000
+      internalID: 1731979924235148053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_73
+      rect:
+        serializedVersion: 2
+        x: 1930
+        y: 112
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeb0ffa5de600a7f0800000000000000
+      internalID: -603474733563966482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_74
+      rect:
+        serializedVersion: 2
+        x: 1840
+        y: 103
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7645fbfe4dc4ce610800000000000000
+      internalID: 1651779640777200743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_75
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 97
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aae5b8d5f76b10c90800000000000000
+      internalID: -7205277270669566294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_76
+      rect:
+        serializedVersion: 2
+        x: 1906
+        y: 100
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ab540ff712b23880800000000000000
+      internalID: -8632641719583351900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_77
+      rect:
+        serializedVersion: 2
+        x: 2002
+        y: 91
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0a99c8a28f25e6b0800000000000000
+      internalID: -5267751950915888629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_78
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 91
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 565ac5b6e71e26650800000000000000
+      internalID: 6224785568062809445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_79
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 89
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67a4f661349c2a850800000000000000
+      internalID: 6386888511541168758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_80
+      rect:
+        serializedVersion: 2
+        x: 1906
+        y: 89
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c005605c15f65abf0800000000000000
+      internalID: -313722202043822068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_81
+      rect:
+        serializedVersion: 2
+        x: 1924
+        y: 94
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e13dc13ab989cd060800000000000000
+      internalID: 6979621316741354270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_82
+      rect:
+        serializedVersion: 2
+        x: 1936
+        y: 93
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9524a42e45704e30800000000000000
+      internalID: 4485714207343650202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_83
+      rect:
+        serializedVersion: 2
+        x: 1944
+        y: 68
+        width: 14
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e09f8531415b0deb0800000000000000
+      internalID: -4697055313518855922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_84
+      rect:
+        serializedVersion: 2
+        x: 1954
+        y: 85
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 236c9f81c4794c6c0800000000000000
+      internalID: -4124005005672200654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_85
+      rect:
+        serializedVersion: 2
+        x: 1982
+        y: 90
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23ffc37f5bba8d560800000000000000
+      internalID: 7338804390825623346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_86
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 73
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f70c1419a19aa2b00800000000000000
+      internalID: 804641415010304127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_87
+      rect:
+        serializedVersion: 2
+        x: 1878
+        y: 75
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f456b735c1717e50800000000000000
+      internalID: 6805345603790722290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_88
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 74
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a60a244514390210800000000000000
+      internalID: 1299627233415661216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_89
+      rect:
+        serializedVersion: 2
+        x: 1930
+        y: 79
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff1e32df0b169a770800000000000000
+      internalID: 8622530374366650879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_90
+      rect:
+        serializedVersion: 2
+        x: 1978
+        y: 77
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88d5a85981030dec0800000000000000
+      internalID: -3544280024594358904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_91
+      rect:
+        serializedVersion: 2
+        x: 1986
+        y: 80
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c42fafdbe76b0f50800000000000000
+      internalID: 6848681921114744009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_92
+      rect:
+        serializedVersion: 2
+        x: 1986
+        y: 75
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9a1e564769176f40800000000000000
+      internalID: 5721569782950402715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_93
+      rect:
+        serializedVersion: 2
+        x: 1866
+        y: 69
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e977f80fc5a89b660800000000000000
+      internalID: 7402099594337679262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_94
+      rect:
+        serializedVersion: 2
+        x: 1874
+        y: 72
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d15a18399506c5b0800000000000000
+      internalID: -5348581351826501167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_95
+      rect:
+        serializedVersion: 2
+        x: 1938
+        y: 70
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 744a591afad5ff2c0800000000000000
+      internalID: -4395691702378716089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_96
+      rect:
+        serializedVersion: 2
+        x: 1962
+        y: 64
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8813296b8ca43f090800000000000000
+      internalID: -8001969886990290552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_97
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 54
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 368d6d43e55474dc0800000000000000
+      internalID: -3654876301672130461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_98
+      rect:
+        serializedVersion: 2
+        x: 1771
+        y: 55
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad527854b1bb81500800000000000000
+      internalID: 367249095435691482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_99
+      rect:
+        serializedVersion: 2
+        x: 1856
+        y: 53
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 466eee4052ad551a0800000000000000
+      internalID: -6821306208051337628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_100
+      rect:
+        serializedVersion: 2
+        x: 1914
+        y: 59
+        width: 11
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c51bf1ad87177e610800000000000000
+      internalID: 1650412552324100444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_101
+      rect:
+        serializedVersion: 2
+        x: 1950
+        y: 54
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4188119f9f450e550800000000000000
+      internalID: 6188039320609327124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_102
+      rect:
+        serializedVersion: 2
+        x: 1986
+        y: 57
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfb5014d54b59be00800000000000000
+      internalID: 1060979542691175419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_103
+      rect:
+        serializedVersion: 2
+        x: 1850
+        y: 49
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7becd4d0b26cbc0a0800000000000000
+      internalID: -6860171719159722313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_104
+      rect:
+        serializedVersion: 2
+        x: 1930
+        y: 48
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ce90ecb071707160800000000000000
+      internalID: 7021236548089716419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_105
+      rect:
+        serializedVersion: 2
+        x: 1942
+        y: 47
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c8028a7240018a0800000000000000
+      internalID: -6336560107339346845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_106
+      rect:
+        serializedVersion: 2
+        x: 1874
+        y: 42
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0f760e72cb1b1f90800000000000000
+      internalID: -6981956275155861745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_107
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 20
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f22ab386e7657e00800000000000000
+      internalID: 1041853128556290804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_108
+      rect:
+        serializedVersion: 2
+        x: 1892
+        y: 34
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d626f0ef7be4822f0800000000000000
+      internalID: -997460765314162067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_109
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 24
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8972df7eb26101d30800000000000000
+      internalID: 4400041213772507032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_110
+      rect:
+        serializedVersion: 2
+        x: 1786
+        y: 27
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3e3fa8aabcf7fe0800000000000000
+      internalID: -1189007843266403408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_111
+      rect:
+        serializedVersion: 2
+        x: 1884
+        y: 26
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaca0852381c34700800000000000000
+      internalID: 523474750719175850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_112
+      rect:
+        serializedVersion: 2
+        x: 1946
+        y: 8
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 584f4181c6605ac60800000000000000
+      internalID: 7828670588583736453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_113
+      rect:
+        serializedVersion: 2
+        x: 1962
+        y: 20
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d9527ab073ef5570800000000000000
+      internalID: 8457728698528979417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_114
+      rect:
+        serializedVersion: 2
+        x: 1988
+        y: 24
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4e2b20e2c683a9e0800000000000000
+      internalID: -1611296070125801908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_115
+      rect:
+        serializedVersion: 2
+        x: 2006
+        y: 20
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6528e56bf377096c0800000000000000
+      internalID: -4138676942027193770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_116
+      rect:
+        serializedVersion: 2
+        x: 2026
+        y: 19
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adf47561d1914bd00800000000000000
+      internalID: 987441831020548058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_117
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 10
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03ed9cea6ac2aafc0800000000000000
+      internalID: -3482922267408998864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_118
+      rect:
+        serializedVersion: 2
+        x: 1884
+        y: 9
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 621e0f87b43a54320800000000000000
+      internalID: 2541617109267439910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_119
+      rect:
+        serializedVersion: 2
+        x: 1894
+        y: 16
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7463fe409956ca0e0800000000000000
+      internalID: -2257317605332273593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_120
+      rect:
+        serializedVersion: 2
+        x: 1903
+        y: 11
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b63922bcce9acdd70800000000000000
+      internalID: 9069310584102753131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_121
+      rect:
+        serializedVersion: 2
+        x: 1914
+        y: 10
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf1e1f3dab3109220800000000000000
+      internalID: 2490512287076573692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_122
+      rect:
+        serializedVersion: 2
+        x: 1978
+        y: 9
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35911e9893ffbe750800000000000000
+      internalID: 6335437923418184019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_123
+      rect:
+        serializedVersion: 2
+        x: 2001
+        y: 0
+        width: 38
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b08c982a3086c9950800000000000000
+      internalID: 6457150330563577867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_124
+      rect:
+        serializedVersion: 2
+        x: 1832
+        y: 0
+        width: 7
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30ab797f5f2481fd0800000000000000
+      internalID: -2371071579622229501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_125
+      rect:
+        serializedVersion: 2
+        x: 1876
+        y: 0
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a408caaf40bb5e650800000000000000
+      internalID: 6261616486988415050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_126
+      rect:
+        serializedVersion: 2
+        x: 1894
+        y: 4
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 040bf193aad9d5080800000000000000
+      internalID: -9197021509592305600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_127
+      rect:
+        serializedVersion: 2
+        x: 1899
+        y: 0
+        width: 9
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e185e2f79e93a330800000000000000
+      internalID: 3720992092590539241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_128
+      rect:
+        serializedVersion: 2
+        x: 1912
+        y: 0
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a25e1d3614202c720800000000000000
+      internalID: 2864854792831886634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_129
+      rect:
+        serializedVersion: 2
+        x: 1920
+        y: 0
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c64edf511768bf010800000000000000
+      internalID: 1223719544019608684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_130
+      rect:
+        serializedVersion: 2
+        x: 1937
+        y: 0
+        width: 14
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e44de8cdb4c84bd60800000000000000
+      internalID: 7905097503392846926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_131
+      rect:
+        serializedVersion: 2
+        x: 1952
+        y: 0
+        width: 9
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e84732ef4d6e453c0800000000000000
+      internalID: -4371615535798717298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_132
+      rect:
+        serializedVersion: 2
+        x: 1960
+        y: 0
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de84aacb085248d0800000000000000
+      internalID: -2863629605386547501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_133
+      rect:
+        serializedVersion: 2
+        x: 1974
+        y: 0
+        width: 11
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21b6a8c3337fe88d0800000000000000
+      internalID: -2842062515393107182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_134
+      rect:
+        serializedVersion: 2
+        x: 1985
+        y: 0
+        width: 6
+        height: 5
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0a947d99ab7013f0800000000000000
+      internalID: -932109154444338676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wheels_135
+      rect:
+        serializedVersion: 2
+        x: 1992
+        y: 0
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5456c21806f2222d0800000000000000
+      internalID: -3305027085005986491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      wheels_0: 4673112251582950578
+      wheels_1: -4380801312336655772
+      wheels_10: -1184038582914995469
+      wheels_100: 1650412552324100444
+      wheels_101: 6188039320609327124
+      wheels_102: 1060979542691175419
+      wheels_103: -6860171719159722313
+      wheels_104: 7021236548089716419
+      wheels_105: -6336560107339346845
+      wheels_106: -6981956275155861745
+      wheels_107: 1041853128556290804
+      wheels_108: -997460765314162067
+      wheels_109: 4400041213772507032
+      wheels_11: -3309832417688262745
+      wheels_110: -1189007843266403408
+      wheels_111: 523474750719175850
+      wheels_112: 7828670588583736453
+      wheels_113: 8457728698528979417
+      wheels_114: -1611296070125801908
+      wheels_115: -4138676942027193770
+      wheels_116: 987441831020548058
+      wheels_117: -3482922267408998864
+      wheels_118: 2541617109267439910
+      wheels_119: -2257317605332273593
+      wheels_12: 8414824211604945382
+      wheels_120: 9069310584102753131
+      wheels_121: 2490512287076573692
+      wheels_122: 6335437923418184019
+      wheels_123: 6457150330563577867
+      wheels_124: -2371071579622229501
+      wheels_125: 6261616486988415050
+      wheels_126: -9197021509592305600
+      wheels_127: 3720992092590539241
+      wheels_128: 2864854792831886634
+      wheels_129: 1223719544019608684
+      wheels_13: 2171453196115151758
+      wheels_130: 7905097503392846926
+      wheels_131: -4371615535798717298
+      wheels_132: -2863629605386547501
+      wheels_133: -2842062515393107182
+      wheels_134: -932109154444338676
+      wheels_135: -3305027085005986491
+      wheels_14: -140561107514458558
+      wheels_15: -6494242496161810837
+      wheels_16: 4265422233848830879
+      wheels_17: -9214966259988177368
+      wheels_18: 3292339062774787867
+      wheels_19: -784350699725807632
+      wheels_2: -6581993127691855439
+      wheels_20: 898152528410480585
+      wheels_21: 4743189186677867890
+      wheels_22: -5630088440929606430
+      wheels_23: -8894020847665681278
+      wheels_24: 4169498684669995926
+      wheels_25: 912907289960392457
+      wheels_26: 1692772318040956085
+      wheels_27: -5260957898788997758
+      wheels_28: 7218668550739179180
+      wheels_29: 4394484891826834787
+      wheels_3: 5767260758280246048
+      wheels_30: -6887920788261492712
+      wheels_31: -5657030421762970248
+      wheels_32: 817799253845655497
+      wheels_33: -445862500753964223
+      wheels_34: 4292648275620188169
+      wheels_35: -8989503392234242979
+      wheels_36: 6667550377128567413
+      wheels_37: 6380430923462877476
+      wheels_38: -6977815071315706230
+      wheels_39: 3429809170989506529
+      wheels_4: 7771588909235068314
+      wheels_40: 1121106324186093565
+      wheels_41: 6393937689960401589
+      wheels_42: 4399389481893772672
+      wheels_43: -4203307155020876502
+      wheels_44: 6193606608336480904
+      wheels_45: 6532677932205665425
+      wheels_46: 2961467157061564911
+      wheels_47: 6536053867058941432
+      wheels_48: -5968623387757123694
+      wheels_49: -5348381250884827434
+      wheels_5: 7305951325879276459
+      wheels_50: 5315639567705865438
+      wheels_51: -2209447294874591227
+      wheels_52: 5789699411234544261
+      wheels_53: 6182753712128432586
+      wheels_54: 1884799666894180272
+      wheels_55: -7098721379212266093
+      wheels_56: -813212817971876218
+      wheels_57: -8968886248905277108
+      wheels_58: 8715691714222175895
+      wheels_59: 6320501975624410143
+      wheels_6: -6794681377156211949
+      wheels_60: -6563869644704306243
+      wheels_61: -3985801321030447955
+      wheels_62: -294051791064521982
+      wheels_63: 6676632650023660466
+      wheels_64: 2952497891742363417
+      wheels_65: 8683805475754377765
+      wheels_66: 8512437269109566123
+      wheels_67: -6868657024648592611
+      wheels_68: 4899347124234295471
+      wheels_69: -3306818803331928938
+      wheels_7: -3700053506294701309
+      wheels_70: 6199139267936681251
+      wheels_71: -4952283227938927221
+      wheels_72: 1731979924235148053
+      wheels_73: -603474733563966482
+      wheels_74: 1651779640777200743
+      wheels_75: -7205277270669566294
+      wheels_76: -8632641719583351900
+      wheels_77: -5267751950915888629
+      wheels_78: 6224785568062809445
+      wheels_79: 6386888511541168758
+      wheels_8: 4115930306702577618
+      wheels_80: -313722202043822068
+      wheels_81: 6979621316741354270
+      wheels_82: 4485714207343650202
+      wheels_83: -4697055313518855922
+      wheels_84: -4124005005672200654
+      wheels_85: 7338804390825623346
+      wheels_86: 804641415010304127
+      wheels_87: 6805345603790722290
+      wheels_88: 1299627233415661216
+      wheels_89: 8622530374366650879
+      wheels_9: 6644062783891701800
+      wheels_90: -3544280024594358904
+      wheels_91: 6848681921114744009
+      wheels_92: 5721569782950402715
+      wheels_93: 7402099594337679262
+      wheels_94: -5348581351826501167
+      wheels_95: -4395691702378716089
+      wheels_96: -8001969886990290552
+      wheels_97: -3654876301672130461
+      wheels_98: 367249095435691482
+      wheels_99: -6821306208051337628
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

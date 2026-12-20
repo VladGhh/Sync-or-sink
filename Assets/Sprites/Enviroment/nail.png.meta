@@ -1,0 +1,1417 @@
+fileFormatVersion: 2
+guid: c9bf13e21c478ef40a133eaebbaceee5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6573687229081397577
+    second: nail_0
+  - first:
+      213: 1259233005790075568
+    second: nail_1
+  - first:
+      213: 3682862944860948294
+    second: nail_2
+  - first:
+      213: -657423249857323304
+    second: nail_3
+  - first:
+      213: 8994008784889618912
+    second: nail_4
+  - first:
+      213: 5772907751970309329
+    second: nail_5
+  - first:
+      213: 5311443540856029590
+    second: nail_6
+  - first:
+      213: 6385108992278354775
+    second: nail_7
+  - first:
+      213: 227450381698832947
+    second: nail_8
+  - first:
+      213: 3817927143227958895
+    second: nail_9
+  - first:
+      213: -5770212304664224797
+    second: nail_10
+  - first:
+      213: 6968220714168116117
+    second: nail_11
+  - first:
+      213: -1842206374520002104
+    second: nail_12
+  - first:
+      213: 386226979694755497
+    second: nail_13
+  - first:
+      213: 1463461779006429067
+    second: nail_14
+  - first:
+      213: 7623830586100478938
+    second: nail_15
+  - first:
+      213: -7025240631315532463
+    second: nail_16
+  - first:
+      213: -6393825923311175238
+    second: nail_17
+  - first:
+      213: -2841512942115709869
+    second: nail_18
+  - first:
+      213: -896337206184319414
+    second: nail_19
+  - first:
+      213: 3368317241365327646
+    second: nail_20
+  - first:
+      213: 6678524393003728507
+    second: nail_21
+  - first:
+      213: 7806608021733882719
+    second: nail_22
+  - first:
+      213: -1508844121977726402
+    second: nail_23
+  - first:
+      213: -3846893892525189491
+    second: nail_24
+  - first:
+      213: -5870745196856984015
+    second: nail_25
+  - first:
+      213: -7353535242983316520
+    second: nail_26
+  - first:
+      213: 2910578061149816234
+    second: nail_27
+  - first:
+      213: -2072421939286186274
+    second: nail_28
+  - first:
+      213: 8300681369992506231
+    second: nail_29
+  - first:
+      213: 7040051628300337237
+    second: nail_30
+  - first:
+      213: 5954050633152563740
+    second: nail_31
+  - first:
+      213: 457010746006495356
+    second: nail_32
+  - first:
+      213: -6782070566580830670
+    second: nail_33
+  - first:
+      213: -6171932293117001960
+    second: nail_34
+  - first:
+      213: -4626803805447917508
+    second: nail_35
+  - first:
+      213: -3932988230510540899
+    second: nail_36
+  - first:
+      213: -8640736544997333376
+    second: nail_37
+  - first:
+      213: 8489567296838351724
+    second: nail_38
+  - first:
+      213: -8465680962247933035
+    second: nail_39
+  - first:
+      213: -1398729236682560696
+    second: nail_40
+  - first:
+      213: 3655201433940145890
+    second: nail_41
+  - first:
+      213: 2707888888224720638
+    second: nail_42
+  - first:
+      213: -1392594760788435181
+    second: nail_43
+  - first:
+      213: 1415465858886473290
+    second: nail_44
+  - first:
+      213: -8541591465026940957
+    second: nail_45
+  - first:
+      213: -2071809403514839032
+    second: nail_46
+  - first:
+      213: 6676880970628361242
+    second: nail_47
+  - first:
+      213: 4028077351407868432
+    second: nail_48
+  - first:
+      213: 2604787931085643936
+    second: nail_49
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 9
+  spritePivot: {x: 0.124291666, y: 0.49630454}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: nail_0
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 1538
+        width: 1674
+        height: 510
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b6d4164b4295c4a0800000000000000
+      internalID: -6573687229081397577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_1
+      rect:
+        serializedVersion: 2
+        x: 1528
+        y: 1656
+        width: 14
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ba909f3fb1b97110800000000000000
+      internalID: 1259233005790075568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_2
+      rect:
+        serializedVersion: 2
+        x: 1538
+        y: 1850
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 647c2e0f5582c1330800000000000000
+      internalID: 3682862944860948294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_3
+      rect:
+        serializedVersion: 2
+        x: 1554
+        y: 1869
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dedb25990d50e6f0800000000000000
+      internalID: -657423249857323304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_4
+      rect:
+        serializedVersion: 2
+        x: 1590
+        y: 1862
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e1a61a665321dc70800000000000000
+      internalID: 8994008784889618912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_5
+      rect:
+        serializedVersion: 2
+        x: 1596
+        y: 1835
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d40a45a30d7d1050800000000000000
+      internalID: 5772907751970309329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_6
+      rect:
+        serializedVersion: 2
+        x: 1602
+        y: 1748
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 691444952c906b940800000000000000
+      internalID: 5311443540856029590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_7
+      rect:
+        serializedVersion: 2
+        x: 1699
+        y: 1573
+        width: 315
+        height: 468
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75b57e87cc67c9850800000000000000
+      internalID: 6385108992278354775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_8
+      rect:
+        serializedVersion: 2
+        x: 1784
+        y: 1805
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33a9f25cae0182300800000000000000
+      internalID: 227450381698832947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_9
+      rect:
+        serializedVersion: 2
+        x: 1792
+        y: 1914
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f66ac6e22800cf430800000000000000
+      internalID: 3817927143227958895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1948
+        height: 1331
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb96e51b761cefa0800000000000000
+      internalID: -5770212304664224797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_11
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 1325
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 593628002d714b060800000000000000
+      internalID: 6968220714168116117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_12
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 1327
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c966c3101b2f66e0800000000000000
+      internalID: -1842206374520002104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_13
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 835
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aeb06744672c5500800000000000000
+      internalID: 386226979694755497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_14
+      rect:
+        serializedVersion: 2
+        x: 1974
+        y: 501
+        width: 30
+        height: 38
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b871a08fbb24f4410800000000000000
+      internalID: 1463461779006429067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 479
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad3f64876894dc960800000000000000
+      internalID: 7623830586100478938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_16
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 478
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 155fbccfdd4518e90800000000000000
+      internalID: -7025240631315532463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_17
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 491
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab97a5dd2319447a0800000000000000
+      internalID: -6393825923311175238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_18
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 489
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35c948cb80be098d0800000000000000
+      internalID: -2841512942115709869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_19
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 490
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a46ea6a5f029f83f0800000000000000
+      internalID: -896337206184319414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_20
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 490
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1f67665faaaebe20800000000000000
+      internalID: 3368317241365327646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 458
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7eb4c41d82eeac50800000000000000
+      internalID: 6678524393003728507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_22
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 437
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5bb92472a4a65c60800000000000000
+      internalID: 7806608021733882719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_23
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 477
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3ad418e3428f0be0800000000000000
+      internalID: -1508844121977726402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_24
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 415
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d869a6fe2661d9ac0800000000000000
+      internalID: -3846893892525189491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_25
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 402
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13e3286195ce68ea0800000000000000
+      internalID: -5870745196856984015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_26
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 442
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d3e9ae38aef2f990800000000000000
+      internalID: -7353535242983316520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_27
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 462
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa541e16353746820800000000000000
+      internalID: 2910578061149816234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_28
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 448
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed6ee14f9374d33e0800000000000000
+      internalID: -2072421939286186274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_29
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 417
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77b2b142ab1f13370800000000000000
+      internalID: 8300681369992506231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_30
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 455
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5508049f7a943b160800000000000000
+      internalID: 7040051628300337237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_31
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 438
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1a8fb3418901a250800000000000000
+      internalID: 5954050633152563740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_32
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 451
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c70e0462ad0a75600800000000000000
+      internalID: 457010746006495356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_33
+      rect:
+        serializedVersion: 2
+        x: 1882
+        y: 449
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23e315da0ce31e1a0800000000000000
+      internalID: -6782070566580830670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_34
+      rect:
+        serializedVersion: 2
+        x: 1906
+        y: 439
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81fbffa9744e85aa0800000000000000
+      internalID: -6171932293117001960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_35
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 407
+        width: 108
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c30f9dae37a4acfb0800000000000000
+      internalID: -4626803805447917508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_36
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 397
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9780aeca083b69c0800000000000000
+      internalID: -3932988230510540899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_37
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 395
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 086a2b594efe51880800000000000000
+      internalID: -8640736544997333376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_38
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 396
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6bb2d01a7001d570800000000000000
+      internalID: 8489567296838351724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_39
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 388
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 593cc67940cd38a80800000000000000
+      internalID: -8465680962247933035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_40
+      rect:
+        serializedVersion: 2
+        x: 964
+        y: 361
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84b25968b27b69ce0800000000000000
+      internalID: -1398729236682560696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_41
+      rect:
+        serializedVersion: 2
+        x: 2002
+        y: 369
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e6308c8652e9b230800000000000000
+      internalID: 3655201433940145890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_42
+      rect:
+        serializedVersion: 2
+        x: 1020
+        y: 362
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef6acd9c89a549520800000000000000
+      internalID: 2707888888224720638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_43
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 353
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31f922f71728cace0800000000000000
+      internalID: -1392594760788435181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_44
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 291
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a461f9ef2beb4a310800000000000000
+      internalID: 1415465858886473290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_45
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 283
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ef8f8e51db267980800000000000000
+      internalID: -8541591465026940957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_46
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 275
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8002f2d03547f33e0800000000000000
+      internalID: -2071809403514839032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_47
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 87
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1c6eddfddb09ac50800000000000000
+      internalID: 6676880970628361242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_48
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 92
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01a567a620b96e730800000000000000
+      internalID: 4028077351407868432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: nail_49
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 7
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a0a59392d0162420800000000000000
+      internalID: 2604787931085643936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 1537655665
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      nail_0: -6573687229081397577
+      nail_1: 1259233005790075568
+      nail_10: -5770212304664224797
+      nail_11: 6968220714168116117
+      nail_12: -1842206374520002104
+      nail_13: 386226979694755497
+      nail_14: 1463461779006429067
+      nail_15: 7623830586100478938
+      nail_16: -7025240631315532463
+      nail_17: -6393825923311175238
+      nail_18: -2841512942115709869
+      nail_19: -896337206184319414
+      nail_2: 3682862944860948294
+      nail_20: 3368317241365327646
+      nail_21: 6678524393003728507
+      nail_22: 7806608021733882719
+      nail_23: -1508844121977726402
+      nail_24: -3846893892525189491
+      nail_25: -5870745196856984015
+      nail_26: -7353535242983316520
+      nail_27: 2910578061149816234
+      nail_28: -2072421939286186274
+      nail_29: 8300681369992506231
+      nail_3: -657423249857323304
+      nail_30: 7040051628300337237
+      nail_31: 5954050633152563740
+      nail_32: 457010746006495356
+      nail_33: -6782070566580830670
+      nail_34: -6171932293117001960
+      nail_35: -4626803805447917508
+      nail_36: -3932988230510540899
+      nail_37: -8640736544997333376
+      nail_38: 8489567296838351724
+      nail_39: -8465680962247933035
+      nail_4: 8994008784889618912
+      nail_40: -1398729236682560696
+      nail_41: 3655201433940145890
+      nail_42: 2707888888224720638
+      nail_43: -1392594760788435181
+      nail_44: 1415465858886473290
+      nail_45: -8541591465026940957
+      nail_46: -2071809403514839032
+      nail_47: 6676880970628361242
+      nail_48: 4028077351407868432
+      nail_49: 2604787931085643936
+      nail_5: 5772907751970309329
+      nail_6: 5311443540856029590
+      nail_7: 6385108992278354775
+      nail_8: 227450381698832947
+      nail_9: 3817927143227958895
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
